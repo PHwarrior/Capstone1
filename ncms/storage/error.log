@@ -1,0 +1,8 @@
+[18-Dec-2026 08:52:53 Asia/Manila] Installer DB error: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+[18-Dec-2026 08:58:23 Asia/Manila] Installer DB error: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+[18-Dec-2026 09:04:33 Asia/Manila] Installer DB error: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[18-Dec-2026 09:04:46 Asia/Manila] Installer DB error: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[18-Dec-2026 09:04:49 Asia/Manila] Installer DB error: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[18-Dec-2026 09:24:19 Asia/Manila] Installer DB error: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+[18-Dec-2026 09:25:04 Asia/Manila] Installer DB error: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+[18-Dec-2026 09:37:24 Asia/Manila] PHP Warning:  Undefined array key "id" in C:\xampp\htdocs\ncms\includes\installer.php on line 113
